@@ -1,0 +1,12 @@
+**/build/
+**/main
+**/*.o
+**/*.a
+**/*.so
+**/*.out
+lvgl-ui/lvgl/
+lvgl-ui/UI/fonts/
+lvgl-ui/UI/images/
+.vscode/
+*.log
+
